@@ -1,0 +1,7 @@
+89008_data/
+*.ipynb_checkpoints/
+__pycache__/
+*.root
+*.h5
+*.parquet
+.DS_Store
